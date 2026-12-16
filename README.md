@@ -1,5 +1,4 @@
-# E-Commerce-Product-Returns-Analysis
-# E-Commerce Product Returns Analysis
+
 
 ## Project Overview
 This project focuses on analyzing e-commerce product returns using Microsoft Power BI. The dashboard explores return patterns across product categories, payment methods, customer age groups, device types and delivery delays.
